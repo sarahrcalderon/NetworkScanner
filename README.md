@@ -36,7 +36,6 @@ Formatos disponíveis: CSV, JSON
 - 📊 **Múltiplos Formatos de Relatório**:
   - CSV (para análise em Excel)
   - JSON (para integração com outras ferramentas)
-  - HTML (relatório visual e interativo)
 - 🎨 **Interface Amigável**: Windows Forms com design moderno
 - ⚡ **Alta Performance**: Otimizado com Task Parallel Library (TPL)
 
