@@ -1,0 +1,44 @@
+# .NET
+bin/
+obj/
+publish/
+*.user
+*.suo
+*.userosscache
+*.vs
+*.sln.docstates
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Relatórios gerados
+reports/
+logs/
+*.csv
+*.json
+*.html
+
+# Build
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# NuGet
+packages/
+*.nupkg
+
+# User-specific
+*.DotSettings.user
+*.user
+*.userosscache
+*.vspscc
+
+# Backup files
+*.bak
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
