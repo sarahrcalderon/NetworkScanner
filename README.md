@@ -77,3 +77,7 @@ Formatos disponíveis: CSV, JSON
 ### Pré-requisitos
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download) ou superior
 - Windows 10/11 (para interface gráfica)
+
+## Clone o repositório
+cd NetworkScanner
+dotnet run 
