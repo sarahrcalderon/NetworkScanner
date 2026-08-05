@@ -26,22 +26,22 @@ Após o scan, escolha salvar o relatório
 
 Formatos disponíveis: CSV, JSON
 
-## ✨ Funcionalidades
+##  Funcionalidades
 
-- 🔍 **Descoberta de Hosts**: Ping sweep para identificar hosts ativos na rede
-- 📡 **Scan de Portas**: Verifica portas comuns (22, 80, 443, 3306, 3389, etc.)
-- 🧵 **Multithreading**: Scan paralelo para alta performance
-- 🏷️ **Detecção de Serviços**: Identifica serviços rodando nas portas abertas
-- 📝 **Captura de Banner**: Coleta banners para identificar versões de serviços
-- 📊 **Múltiplos Formatos de Relatório**:
+-  **Descoberta de Hosts**: Ping sweep para identificar hosts ativos na rede
+-  **Scan de Portas**: Verifica portas comuns (22, 80, 443, 3306, 3389, etc.)
+-  **Multithreading**: Scan paralelo para alta performance
+-  **Detecção de Serviços**: Identifica serviços rodando nas portas abertas
+-  **Captura de Banner**: Coleta banners para identificar versões de serviços
+-  **Múltiplos Formatos de Relatório**:
   - CSV (para análise em Excel)
   - JSON (para integração com outras ferramentas)
-- 🎨 **Interface Amigável**: Windows Forms com design moderno
-- ⚡ **Alta Performance**: Otimizado com Task Parallel Library (TPL)
+-  **Interface Amigável**: Windows Forms com design moderno
+-  **Alta Performance**: Otimizado com Task Parallel Library (TPL)
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+##  Tecnologias Utilizadas
 
 | Tecnologia | Descrição |
 |------------|-----------|
@@ -54,7 +54,7 @@ Formatos disponíveis: CSV, JSON
 
 ---
 
-## 📋 Portas Escaneadas
+##  Portas Escaneadas
 
 | Porta | Serviço | Porta | Serviço |
 |-------|---------|-------|---------|
@@ -72,7 +72,7 @@ Formatos disponíveis: CSV, JSON
 
 ---
 
-## 🚦 Como Executar
+##  Como Executar
 
 ### Pré-requisitos
 - [.NET 8.0 SDK](https://dotnet.microsoft.com/download) ou superior
